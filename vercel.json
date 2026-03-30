@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/tawk.js": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "tawk-jira-webhook",
+  "version": "1.0.0",
+  "description": "Vercel serverless webhook: tawk.to → Jira issue creation",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^37.0.0"
+  }
+}
